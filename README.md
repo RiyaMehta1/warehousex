@@ -37,6 +37,7 @@ It helps warehouse managers and operations teams monitor real-time inventory, in
 
 ## Project Structure
 
+```text
 warehousex/
 ├── client/                  # React + Vite frontend
 │   ├── src/
