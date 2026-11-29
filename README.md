@@ -1,5 +1,8 @@
 # WarehouseX — Smart Warehouse Management System
 
+**Live App:** [https://warehousex-three.vercel.app](https://warehousex-three.vercel.app)  
+**Backend API:** [https://warehousex-api.onrender.com/api/health](https://warehousex-api.onrender.com/api/health)
+
 WarehouseX is an enterprise warehouse management system that started as a **UI/UX design project** (with desktop screens designed in Figma for logistics and warehouse operations) and was built into a **full-stack web application** using React, Tailwind CSS, Node.js, Express, and PostgreSQL.
 
 It helps warehouse managers and operations teams monitor real-time inventory, incoming supplier shipments, outgoing customer orders, warehouse capacity utilization, and stock analytics.
