@@ -54,7 +54,7 @@ warehousex/
 │   └── package.json
 ├── .gitignore
 └── README.md
-
+```
 ---
 
 ## Local Setup & Running Instructions
